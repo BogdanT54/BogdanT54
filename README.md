@@ -1,7 +1,9 @@
 <h1 align="center">Hi 👋, I'm Bogdan</h1>
-<h3 align="center">A passionate Data Scientist from Bucharest</h3>
+<h3 align="center">An aspiring Data Scientist from Bucharest</h3>
 
-- 🌱 I’m currently learning **TensorFlow, PyTorch**
+- 🌱 I’m currently learning **PyTorch**
+
+- 💬 Ask me about **Financial Analysis**
 
 - 📫 How to reach me **tofanbogdan789@gmail.com**
 
